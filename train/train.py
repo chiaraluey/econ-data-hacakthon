@@ -50,14 +50,31 @@ def evaluate(net, D, idx, bs=64):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--epochs", type=int, default=8); ap.add_argument("--bs", type=int, default=32)
-    ap.add_argument("--limit", type=int, default=0); a = ap.parse_args()
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--real", action="store_true", help="add hand-reviewed Wikimedia correct/incorrect images (verdict loss only)")
+    ap.add_argument("--init", default="", help="start from these weights"); a = ap.parse_args()
     torch.set_num_threads(os.cpu_count()); torch.manual_seed(0); np.random.seed(0)
     D = dict(np.load(os.path.join(ROOT, "cache/synth.npz")))
     V = json.load(open(os.path.join(ROOT, "train/vocab.json")))
+    D["syn"] = np.ones(len(D["verdict"]), np.float32)
+    if a.real:
+        from data import load_img, split_of
+        cat = json.load(open(os.path.join(ROOT, "dataset/real/catalog.json"))); rs, ims = [], []
+        for r in cat:
+            if r.get("verdict") not in ("correct", "incorrect"): continue
+            try: ims.append(load_img(os.path.join(ROOT, "dataset/real", r["image"]))); rs.append(r)
+            except Exception: pass
+        n = len(rs)
+        R = {"img": np.stack(ims), "heat": np.zeros((n,) + D["heat"].shape[1:], D["heat"].dtype), "gtype": np.zeros(n, D["gtype"].dtype),
+             "verdict": np.array([r["verdict"] == "incorrect" for r in rs], np.int64), "err": np.zeros(n, D["err"].dtype),
+             "val": np.array([split_of(r["id"]) == "val" for r in rs]), "syn": np.zeros(n, np.float32)}
+        D = {k: np.concatenate([D[k], R[k]]) for k in R}
     tr, va = np.where(~D["val"])[0], np.where(D["val"])[0]
     if a.limit: tr, va = tr[:a.limit], va[:a.limit // 4]
-    print(len(tr), "train", len(va), "val", flush=True)
+    va_real = va[D["syn"][va] == 0]; va = va[D["syn"][va] == 1]
+    print(len(tr), "train", len(va), "val", len(va_real), "real val", flush=True)
     net = Net(len(V["graph_types"]), len(V["error_types"]))
+    if a.init: net.load_state_dict(torch.load(a.init, map_location="cpu"))
     bb = [p for n, p in net.named_parameters() if n.startswith(("stem", "l4"))]; hd = [p for n, p in net.named_parameters() if not n.startswith(("stem", "l4"))]
     opt = torch.optim.AdamW([{"params": bb, "lr": 4e-4}, {"params": hd, "lr": 2e-3}], weight_decay=1e-4)
     steps = max(1, a.epochs * (len(tr) // a.bs)); sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=[4e-4, 2e-3], total_steps=steps, pct_start=0.1)
@@ -69,15 +86,18 @@ if __name__ == "__main__":
             j = np.sort(perm[k * a.bs:(k + 1) * a.bs])
             x = prep(D["img"][j], train=True)
             g, v, e, h = net(x)
-            yh = torch.from_numpy(D["heat"][j]); wrong = torch.from_numpy(D["verdict"][j]).float()
-            lh = (F.binary_cross_entropy_with_logits(h, yh, pos_weight=torch.tensor(6.0), reduction="none").mean((1, 2)) * wrong).sum() / wrong.sum().clamp(min=1)
-            loss = (F.cross_entropy(g, torch.from_numpy(D["gtype"][j])) + F.binary_cross_entropy_with_logits(v, wrong, pos_weight=pw)
-                    + F.cross_entropy(e, torch.from_numpy(D["err"][j])) + lh)
+            yh = torch.from_numpy(D["heat"][j]); wrong = torch.from_numpy(D["verdict"][j]).float(); sy = torch.from_numpy(D["syn"][j])
+            lh = (F.binary_cross_entropy_with_logits(h, yh, pos_weight=torch.tensor(6.0), reduction="none").mean((1, 2)) * wrong * sy).sum() / (wrong * sy).sum().clamp(min=1)
+            ms = lambda l: (l * sy).sum() / sy.sum().clamp(min=1)
+            loss = (ms(F.cross_entropy(g, torch.from_numpy(D["gtype"][j]), reduction="none")) + F.binary_cross_entropy_with_logits(v, wrong, pos_weight=pw)
+                    + ms(F.cross_entropy(e, torch.from_numpy(D["err"][j]), reduction="none")) + lh)
             opt.zero_grad(); loss.backward(); opt.step(); sched.step(); tot += loss.item()
             if k % 50 == 0: print(f"ep{ep} step{k} loss {loss.item():.3f} {time.time() - t0:.0f}s", flush=True)
         m = evaluate(net, D, va) | {"epoch": ep, "train_loss": tot / (k + 1), "sec": round(time.time() - t0)}
+        if len(va_real):
+            mr = evaluate(net, D, va_real); m |= {"real_" + k: mr[k] for k in ("verdict_acc", "correct_recall", "incorrect_recall")}
         print(json.dumps(m), flush=True); log.append(m)
-        score = m["verdict_acc"] + m["error_type_acc_on_wrong"] + m["graph_type_acc"] + m["error_location_hit"]
+        score = m["verdict_acc"] + m["error_type_acc_on_wrong"] + m["graph_type_acc"] + m["error_location_hit"] + m.get("real_verdict_acc", 0)
         if score > best:
             best = score; torch.save(net.state_dict(), os.path.join(ROOT, "train/model.pt"))
     json.dump(log, open(os.path.join(ROOT, "train/metrics.json"), "w"), indent=1)

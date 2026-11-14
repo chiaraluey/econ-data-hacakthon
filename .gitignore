@@ -10,3 +10,4 @@ train/model.pt
 images/
 images_dl/
 *.log
+train/*.pt

@@ -33,7 +33,8 @@ def predict(net, paths, bs=32):
             if pv[k] > 0.5:
                 et = ET[int(pe[k].argmax())]
                 r.update(error_type=et, error_conf=round(float(pe[k].max()), 3), error_bbox=[round(max(0, x)) for x in box])
-                if isinstance(FIX, dict) and FIX.get(et): r["fix"] = FIX[et]
+                t = FIX.get(f'{r["graph_type"]}/{et}')
+                if t: r.update(explanation=t["explanation"], fix=t["fix"])
             out.append(r)
     return out
 
