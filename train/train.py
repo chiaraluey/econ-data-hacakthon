@@ -60,7 +60,7 @@ if __name__ == "__main__":
     net = Net(len(V["graph_types"]), len(V["error_types"]))
     bb = [p for n, p in net.named_parameters() if n.startswith(("stem", "l4"))]; hd = [p for n, p in net.named_parameters() if not n.startswith(("stem", "l4"))]
     opt = torch.optim.AdamW([{"params": bb, "lr": 4e-4}, {"params": hd, "lr": 2e-3}], weight_decay=1e-4)
-    steps = a.epochs * (len(tr) // a.bs); sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=[4e-4, 2e-3], total_steps=steps, pct_start=0.1)
+    steps = max(1, a.epochs * (len(tr) // a.bs)); sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=[4e-4, 2e-3], total_steps=steps, pct_start=0.1)
     pw = torch.tensor((D["verdict"][tr] == 0).sum() / max(1, D["verdict"][tr].sum()))
     best, log = -1, []
     for ep in range(a.epochs):
