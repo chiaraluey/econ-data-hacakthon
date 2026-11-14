@@ -1,0 +1,13 @@
+[
+ {
+  "graph_type_acc": 0.50625,
+  "verdict_acc": 0.675,
+  "correct_recall": 0.4430379746835443,
+  "incorrect_recall": 0.7510373443983402,
+  "error_type_acc_on_wrong": 0.36929460580912865,
+  "error_location_hit": 0.8387096774193549,
+  "epoch": 0,
+  "train_loss": 4.1342558562755585,
+  "sec": 47
+ }
+]
