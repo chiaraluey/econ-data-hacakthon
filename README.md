@@ -8,3 +8,37 @@ Micro and macro economics graphs labeled correct or incorrect, with explanations
 - **Train the baseline (CPU):** `python3 train/data.py && python3 train/train.py --epochs 15`
 - **Whiteboard viewer:** `python3 -m http.server`, then open `/viewer/index.html`
 - **Rebuild the export:** `python3 export.py`
+
+## How accurate is it?
+
+Baseline model: `train/model.pt` (ResNet-18, CPU-trained, about 46 MB, in the `data-v1` release). It was trained for 5 epochs on synthetic graphs, then fine-tuned for 4 epochs with 1,012 hand-reviewed real diagrams added. All numbers below are on held-out data the model never trained on.
+
+**Synthetic held-out set** (873 graphs: 206 correct, 667 wrong)
+
+| Task | Accuracy |
+|---|---|
+| Graph type (41 types) | 99.0% |
+| Right vs wrong | 88.2% (correct graphs passed: 90.8%, wrong graphs caught: 87.4%) |
+| Which mistake it is (on wrong graphs) | 94.5% |
+| Points at the wrong part of the graph (heatmap peak on the faulty element) | 89.4% |
+
+**By drawing style** (same held-out set)
+
+| Style | n | Graph type | Right vs wrong | Which mistake |
+|---|---|---|---|---|
+| Clean / textbook | 196 | 100% | 90.8% | 98.7% |
+| Hand-drawn (marker, pencil, handwriting) | 342 | 98.5% | 88.6% | 96.2% |
+| Photo of a hand-drawn graph (tilt, glare, blur) | 335 | 98.8% | 86.3% | 90.2% |
+
+**Real diagrams from Wikimedia Commons** (222 held out, hand-reviewed)
+
+- Right vs wrong: 99.1%. Correct diagrams passed: 99.5%. Wrong diagrams caught: 1 of 2.
+- Before real images were added, the synthetic-only model flagged about 90% of correct real diagrams as wrong. Fine-tuning fixed that.
+
+**Limits, read before relying on it**
+
+- Genuinely wrong diagrams are rare online: only 18 among the 1,862 reviewed. So wrong-graph detection on real diagrams is essentially unmeasured. The 87–91% "caught" rates come from synthetic mistakes.
+- Mistake type, location, and fix steps are scored only on synthetic graphs. Real diagrams have a right/wrong label but no per-element annotations.
+- Hand-drawn results come from synthetic hand-drawn renders, not real photos of people's drawings. Test it on your own photos with `python3 train/predict.py photo.jpg`.
+- Metrics files: `train/metrics_synth_only.json`, `train/metrics_finetune.json`, `train/metrics_by_style.json`, and `train/metrics_real.json`. The last one covers all reviewed real images, including training ones, so it overstates accuracy.
+

@@ -1,7 +1,7 @@
 {
  "n": 1234,
  "n_incorrect": 18,
- "verdict_acc": 0.11426256077795786,
- "correct_recall": 0.10115131578947369,
- "incorrect_recall": 1.0
+ "verdict_acc": 0.9951377633711507,
+ "correct_recall": 0.9983552631578947,
+ "incorrect_recall": 0.7777777777777778
 }
