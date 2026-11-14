@@ -25,7 +25,7 @@ body{font-family:system-ui,sans-serif;margin:0;display:flex;height:100vh}
 </div>
 <div id="main">
  <div id="mode"><label><input type="radio" name="m" value="image" checked> raster + overlay</label><label><input type="radio" name="m" value="vector"> vector redraw (drag to move)</label>
- <button class="btn" id="prev">◀ step</button><button class="btn" id="next">step ▶</button><button class="btn" id="err">show error</button><button class="btn" id="reset">reset</button></div>
+ <button class="btn" id="prev">◀ step</button><button class="btn" id="next">step ▶</button><button class="btn" id="err">show error</button><button class="btn" id="fix">apply fix</button><button class="btn" id="reset">reset</button></div>
  <div id="board"><img id="img"><svg id="svg" viewBox="0 0 800 600"></svg></div>
  <div id="info"></div>
 </div>
@@ -93,11 +93,36 @@ function info(hover) {
   if (hover) h += `<p><b>hover:</b> ${hover.id} · ${hover.kind} · role=${hover.role}${hover.label ? " · “" + hover.label + "”" : ""}</p>`;
   if (step >= 0 && steps[step]) h += `<p><b>Step ${step + 1}/${steps.length}:</b> ${steps[step].text}</p>`;
   if (a.error && step == -2) h += `<p class="bad"><b>${a.error.type}</b>: ${a.error.explanation}<br><b>Fix:</b> ${a.error.fix}</p>`;
+  if (step == -3 && a.correction) h += `<p class="ok"><b>Fixed:</b> ${a.correction.fix}<br>${a.correction.actions.filter(x => !x.follows).map(x => x.action + " " + x.element + (x.to_label ? " → “" + x.to_label + "”" : "")).join("<br>")}</p>`;
   $("info").innerHTML = h;
 }
 const stepIds = s => s.highlight || s.ids || s.element_ids || [];
 $("next").onclick = () => { const s = cur.explanation_steps || []; if (!s.length) return; step = Math.min(step + 1, s.length - 1); highlight(stepIds(s[step])); info(); };
 $("prev").onclick = () => { const s = cur.explanation_steps || []; if (!s.length) return; step = Math.max(step - 1, 0); highlight(stepIds(s[step])); info(); };
 $("err").onclick = () => { if (!cur.error) return; step = -2; highlight(cur.error.highlight); info(); };
-$("reset").onclick = () => { cur._off = {}; step = -1; draw(); };
+$("reset").onclick = () => { cur._off = {}; load(cur); };
+const GEOM = ["polyline", "polygon", "center", "from", "to", "bbox", "label_bbox"];
+const lerp = (a, b, t) => Array.isArray(a) && Array.isArray(b) && a.length == b.length ? a.map((v, i) => lerp(v, b[i], t)) : typeof a == "number" && typeof b == "number" ? a + (b - a) * t : (t < 1 ? a : b);
+$("fix").onclick = () => {
+  const c = cur && cur.correction; if (!c || cur._fixed) return;
+  document.querySelector("input[value=vector]").checked = true;
+  const start = Object.fromEntries(cur.elements.map(e => [e.id, JSON.parse(JSON.stringify(e))]));
+  let target = cur.elements.map(e => JSON.parse(JSON.stringify(e)));
+  const by = () => Object.fromEntries(target.map(e => [e.id, e])), changed = [];
+  for (const a of c.actions) {
+    const e = by()[a.element]; changed.push(a.element);
+    if (a.action == "move" && e) { for (const g of ["polyline", "polygon", "center", "from", "to", "data_xy"]) if (a["to_" + g]) e[g] = a["to_" + g]; if (a.to_bbox) e.bbox = a.to_bbox; }
+    else if (a.action == "relabel" && e) { e.label = a.to_label; if (a.label_bbox) e.label_bbox = a.label_bbox; }
+    else if (a.action == "add") { const n = { id: a.element, kind: a.kind, role: a.role, label: a.label, bbox: a.bbox }; for (const g of ["polyline", "polygon", "center", "from", "to"]) if (a[g]) n[g] = a[g]; target.push(n); }
+    else if (a.action == "remove") target = target.filter(x => x.id != a.element);
+  }
+  const t0 = performance.now(), D = 700;
+  const frame = now => {
+    const t = Math.min(1, (now - t0) / D), k = t * t * (3 - 2 * t);
+    cur.elements = target.map(e => { const s0 = start[e.id]; if (!s0) return e; const o = { ...e }; for (const g of GEOM) if (s0[g] && e[g]) o[g] = lerp(s0[g], e[g], k); return o; });
+    draw(); highlight(changed);
+    if (t < 1) requestAnimationFrame(frame); else { cur.elements = target; cur._fixed = true; step = -3; draw(); highlight(changed); info(); }
+  };
+  requestAnimationFrame(frame);
+};
 </script></body></html>
