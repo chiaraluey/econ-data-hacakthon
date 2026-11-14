@@ -33,9 +33,12 @@ Baseline model: `train/model.pt` (ResNet-18, CPU-trained, about 46 MB, in the `d
 **Real diagrams from Wikimedia Commons** (222 held out, hand-reviewed)
 
 - Right vs wrong: 99.1%. Correct diagrams passed: 99.5%. Wrong diagrams caught: 1 of 2.
+- Caution: 220 of these 222 are correct, so a model that always answers "correct" would also score 99.1%. This mainly shows the model no longer rejects real correct diagrams. It says almost nothing about catching real mistakes.
 - Before real images were added, the synthetic-only model flagged about 90% of correct real diagrams as wrong. Fine-tuning fixed that.
 
 **Limits, read before relying on it**
+
+- The synthetic test graphs come from the same generator as the training graphs: same mistake types, same drawing styles. High synthetic scores mean the model is good at the generator's mistakes, not at every mistake a person can make.
 
 - Genuinely wrong diagrams are rare online: only 18 among the 1,862 reviewed. So wrong-graph detection on real diagrams is essentially unmeasured. The 87–91% "caught" rates come from synthetic mistakes.
 - Mistake type, location, and fix steps are scored only on synthetic graphs. Real diagrams have a right/wrong label but no per-element annotations.
