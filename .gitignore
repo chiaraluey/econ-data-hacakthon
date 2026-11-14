@@ -11,3 +11,4 @@ images/
 images_dl/
 *.log
 train/*.pt
+*.checked.png

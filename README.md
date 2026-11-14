@@ -9,6 +9,32 @@ Micro and macro economics graphs labeled correct or incorrect, with explanations
 - **Whiteboard viewer:** `python3 -m http.server`, then open `/viewer/index.html`
 - **Rebuild the export:** `python3 export.py`
 
+## Check drawings offline (Mac/Linux, no internet)
+
+One-time setup (needs internet once):
+```bash
+python3 -m venv .venv && .venv/bin/pip install torch torchvision pillow numpy
+# download model.pt from the data-v1 release into train/
+```
+Then, fully offline:
+```bash
+.venv/bin/python check.py drawing.png            # or a folder
+```
+It prints graph type, correct/wrong, the mistake, why, and how to fix it, and saves `<name>.checked.png` with the suspected error boxed. Verified on macOS (Apple Silicon) with outbound network blocked by `sandbox-exec`; results matched the training machine exactly.
+
+**Optional: plain-English tutor text from Bonsai 4B in LM Studio** (also offline, talks only to localhost):
+```bash
+lms get https://huggingface.co/prism-ml/Ternary-Bonsai-2-4B-gguf   # Q2_0 + mmproj-Q8_0 (vision), ~1.6 GB
+lms server start && lms load ternary-bonsai-2-4b --identifier bonsai-4b -y
+.venv/bin/python check.py --explain drawing.png
+```
+The vision model above decides right/wrong; Bonsai only rewrites the result as tutor text (about 1-2 s per graph with `BONSAI_REASONING=none`, the default). In testing, Bonsai 4B was **not** reliable as a grader or explainer:
+- Asked to grade on its own, it called all 3 test drawings wrong, including the 2 correct ones, with made-up reasons.
+- Told the checker's answer, it just agreed, including on a deliberately wrong mirrored drawing.
+- In 4 of 5 explanations of wrong graphs it added economics errors, for example "MR must be parallel to demand".
+
+Treat the checker's own `why`/`fix` lines as authoritative and Bonsai's text as a draft. `LMSTUDIO_MODEL` selects a larger local model.
+
 ## How accurate is it?
 
 Baseline model: `train/model.pt` (ResNet-18, CPU-trained, about 46 MB, in the `data-v1` release). It was trained for 5 epochs on synthetic graphs, then fine-tuned for 4 epochs with 1,012 hand-reviewed real diagrams added. All numbers below are on held-out data the model never trained on.
