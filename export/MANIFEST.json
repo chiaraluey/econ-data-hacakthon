@@ -1,18 +1,17 @@
 {
  "schema_version": "1.0",
  "records_file": "records.jsonl.gz",
- "records_sha256": "e4b2e94283c8e34241d588bb8507048ddce2eec69bb17b39ab2c9774af89e40d",
+ "records_sha256": "fd780350076dcbd588918eba5cf506045befc42adcddfaf8c8e78ffc787a70dd",
  "counts": {
   "synthetic": {
    "incorrect": 5362,
    "correct": 1640
   },
   "wikimedia": {
-   "correct": 697,
-   "ambiguous": 84,
-   "off_topic": 284,
-   "unreviewed": 789,
-   "incorrect": 8
+   "correct": 1216,
+   "ambiguous": 121,
+   "off_topic": 507,
+   "incorrect": 18
   },
   "openstax": {
    "unreviewed": 317

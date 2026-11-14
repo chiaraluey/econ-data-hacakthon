@@ -3675,5 +3675,2791 @@
  "circular_flow:49": {
   "verdict": "ambiguous",
   "note": "innovation flowchart"
+ },
+ "elasticity:25": {
+  "verdict": "correct"
+ },
+ "elasticity:26": {
+  "verdict": "ambiguous",
+  "note": "Faint, unreadable labels."
+ },
+ "elasticity:27": {
+  "verdict": "correct"
+ },
+ "elasticity:28": {
+  "verdict": "correct"
+ },
+ "elasticity:29": {
+  "verdict": "off_topic",
+  "note": "Historical data chart."
+ },
+ "elasticity:30": {
+  "verdict": "correct"
+ },
+ "elasticity:31": {
+  "verdict": "correct"
+ },
+ "elasticity:32": {
+  "verdict": "correct"
+ },
+ "elasticity:33": {
+  "verdict": "correct"
+ },
+ "elasticity:34": {
+  "verdict": "correct"
+ },
+ "elasticity:35": {
+  "verdict": "correct"
+ },
+ "elasticity:36": {
+  "verdict": "correct"
+ },
+ "elasticity:37": {
+  "verdict": "correct"
+ },
+ "elasticity:38": {
+  "verdict": "correct"
+ },
+ "elasticity:39": {
+  "verdict": "correct",
+  "note": "Anomalous (upward-sloping) demand, deliberate."
+ },
+ "elasticity:40": {
+  "verdict": "correct"
+ },
+ "elasticity:41": {
+  "verdict": "correct"
+ },
+ "elasticity:42": {
+  "verdict": "correct"
+ },
+ "elasticity:43": {
+  "verdict": "correct"
+ },
+ "elasticity:44": {
+  "verdict": "correct"
+ },
+ "elasticity:45": {
+  "verdict": "correct"
+ },
+ "elasticity:46": {
+  "verdict": "correct"
+ },
+ "elasticity:47": {
+  "verdict": "correct"
+ },
+ "elasticity:48": {
+  "verdict": "correct"
+ },
+ "elasticity:49": {
+  "verdict": "correct"
+ },
+ "ppf:50": {
+  "verdict": "correct"
+ },
+ "ppf:51": {
+  "verdict": "correct"
+ },
+ "ppf:52": {
+  "verdict": "correct"
+ },
+ "ppf:53": {
+  "verdict": "correct"
+ },
+ "ppf:54": {
+  "verdict": "correct"
+ },
+ "ppf:55": {
+  "verdict": "correct"
+ },
+ "ppf:56": {
+  "verdict": "correct"
+ },
+ "ppf:57": {
+  "verdict": "correct"
+ },
+ "ppf:58": {
+  "verdict": "correct"
+ },
+ "ppf:59": {
+  "verdict": "correct"
+ },
+ "ppf:60": {
+  "verdict": "correct"
+ },
+ "ppf:61": {
+  "verdict": "correct"
+ },
+ "ppf:62": {
+  "verdict": "correct"
+ },
+ "ppf:63": {
+  "verdict": "correct"
+ },
+ "ppf:64": {
+  "verdict": "incorrect",
+  "error_type": "ppf_bowed_in",
+  "severity": "minor",
+  "highlight": [
+   "ppf"
+  ],
+  "explanation": "The frontier is convex to the origin, which implies decreasing opportunity cost. The standard PPF is concave (bowed out) because resources are not equally suited to both goods. (File title says it is intentionally 'inverted'.)",
+  "fix": "Draw the PPF bowed outward from the origin.",
+  "note": "intentional counterexample, language variant"
+ },
+ "ppf:65": {
+  "verdict": "incorrect",
+  "error_type": "ppf_bowed_in",
+  "severity": "minor",
+  "highlight": [
+   "ppf"
+  ],
+  "explanation": "The frontier is convex to the origin, which implies decreasing opportunity cost. The standard PPF is concave (bowed out) because resources are not equally suited to both goods. (File title says it is intentionally 'inverted'.)",
+  "fix": "Draw the PPF bowed outward from the origin.",
+  "note": "intentional counterexample, language variant"
+ },
+ "ppf:66": {
+  "verdict": "incorrect",
+  "error_type": "ppf_bowed_in",
+  "severity": "minor",
+  "highlight": [
+   "ppf"
+  ],
+  "explanation": "The frontier is convex to the origin, which implies decreasing opportunity cost. The standard PPF is concave (bowed out) because resources are not equally suited to both goods. (File title says it is intentionally 'inverted'.)",
+  "fix": "Draw the PPF bowed outward from the origin.",
+  "note": "intentional counterexample, language variant"
+ },
+ "ppf:67": {
+  "verdict": "incorrect",
+  "error_type": "ppf_bowed_in",
+  "severity": "minor",
+  "highlight": [
+   "ppf"
+  ],
+  "explanation": "The frontier is convex to the origin, which implies decreasing opportunity cost. The standard PPF is concave (bowed out) because resources are not equally suited to both goods. (File title says it is intentionally 'inverted'.)",
+  "fix": "Draw the PPF bowed outward from the origin.",
+  "note": "intentional counterexample, language variant"
+ },
+ "ppf:68": {
+  "verdict": "incorrect",
+  "error_type": "ppf_bowed_in",
+  "severity": "minor",
+  "highlight": [
+   "ppf"
+  ],
+  "explanation": "The frontier is convex to the origin, which implies decreasing opportunity cost. The standard PPF is concave (bowed out) because resources are not equally suited to both goods. (File title says it is intentionally 'inverted'.)",
+  "fix": "Draw the PPF bowed outward from the origin.",
+  "note": "intentional counterexample, language variant"
+ },
+ "ppf:69": {
+  "verdict": "incorrect",
+  "error_type": "ppf_bowed_in",
+  "severity": "minor",
+  "highlight": [
+   "ppf"
+  ],
+  "explanation": "The frontier is convex to the origin, which implies decreasing opportunity cost. The standard PPF is concave (bowed out) because resources are not equally suited to both goods. (File title says it is intentionally 'inverted'.)",
+  "fix": "Draw the PPF bowed outward from the origin.",
+  "note": "intentional counterexample, language variant"
+ },
+ "ppf:70": {
+  "verdict": "incorrect",
+  "error_type": "ppf_bowed_in",
+  "severity": "minor",
+  "highlight": [
+   "ppf"
+  ],
+  "explanation": "The frontier is convex to the origin, which implies decreasing opportunity cost. The standard PPF is concave (bowed out) because resources are not equally suited to both goods. (File title says it is intentionally 'inverted'.)",
+  "fix": "Draw the PPF bowed outward from the origin.",
+  "note": "intentional counterexample, language variant"
+ },
+ "ppf:71": {
+  "verdict": "correct"
+ },
+ "ppf:72": {
+  "verdict": "correct"
+ },
+ "ppf:73": {
+  "verdict": "correct"
+ },
+ "ppf:74": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:25": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:26": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:27": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:28": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:29": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:30": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:31": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:32": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:33": {
+  "verdict": "incorrect",
+  "error_type": "per_unit_tax_labeled_lump_sum",
+  "severity": "minor",
+  "highlight": [
+   "S_with_tax",
+   "tax_arrow"
+  ],
+  "explanation": "The supply curve is shifted up by a fixed amount per unit, which is a per-unit (specific) tax, but the gap is labeled 'Magnitude of Lump Sum Tax'. A lump-sum tax does not change marginal cost, so it would not shift supply.",
+  "fix": "Relabel the vertical gap as 'Per-unit tax' (or remove the supply shift if a lump-sum tax is intended)."
+ },
+ "per_unit_tax:34": {
+  "verdict": "incorrect",
+  "error_type": "per_unit_tax_labeled_lump_sum",
+  "severity": "minor",
+  "highlight": [
+   "S_with_tax",
+   "tax_arrow"
+  ],
+  "explanation": "The supply curve is shifted up by a fixed amount per unit, which is a per-unit (specific) tax, but the gap is labeled 'Magnitude of Lump Sum Tax'. A lump-sum tax does not change marginal cost, so it would not shift supply.",
+  "fix": "Relabel the vertical gap as 'Per-unit tax' (or remove the supply shift if a lump-sum tax is intended)."
+ },
+ "per_unit_tax:35": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:36": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:37": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:38": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:39": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:40": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:41": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:42": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:43": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:44": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:45": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:46": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:47": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:48": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "per_unit_tax:49": {
+  "verdict": "off_topic",
+  "note": "photo / map / icon / data chart"
+ },
+ "edgeworth_box:0": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:1": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:2": {
+  "verdict": "ambiguous",
+  "note": "Edgeworth's original 1881 figure"
+ },
+ "edgeworth_box:3": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:4": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:5": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:6": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:7": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:8": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:9": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:10": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:11": {
+  "verdict": "ambiguous",
+  "note": "Deliberate pathological preferences example"
+ },
+ "edgeworth_box:12": {
+  "verdict": "ambiguous",
+  "note": "Deliberate pathological preferences example"
+ },
+ "edgeworth_box:13": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:14": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:15": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:16": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:17": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:18": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:19": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:20": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:21": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:22": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:23": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:24": {
+  "verdict": "correct"
+ },
+ "per_unit_tax:50": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:51": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:52": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:53": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:54": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:55": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:56": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:57": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:58": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:59": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:60": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:61": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:62": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:63": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:64": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:65": {
+  "verdict": "off_topic",
+  "note": "photo / map / data chart / logo"
+ },
+ "per_unit_tax:66": {
+  "verdict": "correct",
+  "true_family": "price_control"
+ },
+ "edgeworth_box:25": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:26": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:27": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:28": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:29": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:30": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:31": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:32": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:33": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:34": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:35": {
+  "verdict": "ambiguous",
+  "note": "Indifference map only"
+ },
+ "edgeworth_box:36": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:37": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:38": {
+  "verdict": "correct"
+ },
+ "edgeworth_box:39": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:50": {
+  "verdict": "ambiguous",
+  "note": "Bar-based Lorenz chart"
+ },
+ "lorenz_curve:51": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:52": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:53": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:54": {
+  "verdict": "correct",
+  "note": "crossing Lorenz curves (legitimate)"
+ },
+ "lorenz_curve:55": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:56": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:57": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:58": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:59": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:60": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:61": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:62": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:63": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:64": {
+  "verdict": "off_topic",
+  "note": "network graph"
+ },
+ "lorenz_curve:65": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:66": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:67": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:68": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:69": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:70": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:71": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:72": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:73": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:74": {
+  "verdict": "correct"
+ },
+ "is_lm:25": {
+  "verdict": "correct"
+ },
+ "is_lm:26": {
+  "verdict": "correct"
+ },
+ "is_lm:27": {
+  "verdict": "correct"
+ },
+ "is_lm:28": {
+  "verdict": "ambiguous",
+  "note": "Multi-panel derivation, unclear labels"
+ },
+ "is_lm:29": {
+  "verdict": "correct"
+ },
+ "is_lm:30": {
+  "verdict": "correct"
+ },
+ "is_lm:31": {
+  "verdict": "correct"
+ },
+ "is_lm:32": {
+  "verdict": "correct"
+ },
+ "is_lm:33": {
+  "verdict": "correct"
+ },
+ "is_lm:34": {
+  "verdict": "correct"
+ },
+ "is_lm:35": {
+  "verdict": "correct"
+ },
+ "is_lm:36": {
+  "verdict": "correct"
+ },
+ "is_lm:37": {
+  "verdict": "correct"
+ },
+ "is_lm:38": {
+  "verdict": "correct"
+ },
+ "is_lm:39": {
+  "verdict": "correct"
+ },
+ "is_lm:40": {
+  "verdict": "correct"
+ },
+ "is_lm:41": {
+  "verdict": "correct"
+ },
+ "is_lm:42": {
+  "verdict": "correct"
+ },
+ "is_lm:43": {
+  "verdict": "correct"
+ },
+ "is_lm:44": {
+  "verdict": "correct"
+ },
+ "is_lm:45": {
+  "verdict": "correct"
+ },
+ "is_lm:46": {
+  "verdict": "ambiguous",
+  "note": "Too faint"
+ },
+ "is_lm:47": {
+  "verdict": "correct"
+ },
+ "is_lm:48": {
+  "verdict": "correct"
+ },
+ "is_lm:49": {
+  "verdict": "correct"
+ },
+ "labor_market:25": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:26": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:27": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:28": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:29": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:30": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:31": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:32": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:33": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:34": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:42": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:43": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:44": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:45": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:46": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:47": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:48": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:49": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "labor_market:36": {
+  "verdict": "correct"
+ },
+ "labor_market:37": {
+  "verdict": "correct"
+ },
+ "labor_market:38": {
+  "verdict": "correct"
+ },
+ "labor_market:39": {
+  "verdict": "correct"
+ },
+ "labor_market:41": {
+  "verdict": "correct"
+ },
+ "labor_market:35": {
+  "verdict": "ambiguous",
+  "note": "Labour-embodied/commanded value curves (classical)"
+ },
+ "labor_market:40": {
+  "verdict": "ambiguous",
+  "note": "Labour-embodied/commanded value curves (classical)"
+ },
+ "market_structure:0": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:1": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:2": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:3": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:4": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:5": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:6": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:7": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:8": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:9": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:10": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:11": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:12": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:13": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:14": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:15": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:16": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:17": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:18": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:19": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:20": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:21": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:22": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:23": {
+  "verdict": "off_topic",
+  "note": "flowchart / org chart / document / business matrix"
+ },
+ "market_structure:24": {
+  "verdict": "correct",
+  "true_family": "monopoly",
+  "note": "price regulation of monopoly"
+ },
+ "labor_market:50": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:51": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:52": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:53": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:54": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:55": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:56": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:57": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:58": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:59": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:60": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "labor_market:61": {
+  "verdict": "correct",
+  "note": "minimum wage above equilibrium"
+ },
+ "market_structure:25": {
+  "verdict": "correct",
+  "true_family": "monopolistic_competition"
+ },
+ "market_structure:29": {
+  "verdict": "correct",
+  "true_family": "perfect_competition"
+ },
+ "market_structure:35": {
+  "verdict": "correct",
+  "true_family": "per_unit_tax"
+ },
+ "market_structure:26": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "market_structure:27": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "market_structure:28": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "market_structure:30": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "market_structure:31": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "market_structure:32": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "market_structure:33": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "market_structure:34": {
+  "verdict": "off_topic",
+  "note": "railway drawing / map / photo / business diagram"
+ },
+ "consumer_producer_surplus:0": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:1": {
+  "verdict": "off_topic",
+  "note": "table"
+ },
+ "consumer_producer_surplus:2": {
+  "verdict": "correct",
+  "true_family": "price_control"
+ },
+ "consumer_producer_surplus:3": {
+  "verdict": "correct",
+  "true_family": "price_control"
+ },
+ "consumer_producer_surplus:4": {
+  "verdict": "correct",
+  "true_family": "price_control"
+ },
+ "consumer_producer_surplus:5": {
+  "verdict": "ambiguous",
+  "note": "Surplus labels without shaded areas"
+ },
+ "consumer_producer_surplus:6": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:7": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:8": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:9": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:10": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:11": {
+  "verdict": "correct",
+  "true_family": "price_control"
+ },
+ "consumer_producer_surplus:12": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:13": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:14": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:15": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:16": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:17": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:18": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:19": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:20": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:21": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:22": {
+  "verdict": "ambiguous",
+  "note": "Blurred, partial CS region"
+ },
+ "consumer_producer_surplus:23": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:24": {
+  "verdict": "correct"
+ },
+ "budget_line:0": {
+  "verdict": "correct"
+ },
+ "budget_line:1": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:2": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:3": {
+  "verdict": "correct"
+ },
+ "budget_line:4": {
+  "verdict": "correct"
+ },
+ "budget_line:5": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:6": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:7": {
+  "verdict": "correct"
+ },
+ "budget_line:8": {
+  "verdict": "off_topic",
+  "note": "fiscal budget chart/map"
+ },
+ "budget_line:9": {
+  "verdict": "off_topic",
+  "note": "fiscal budget chart/map"
+ },
+ "budget_line:10": {
+  "verdict": "off_topic",
+  "note": "fiscal budget chart/map"
+ },
+ "budget_line:11": {
+  "verdict": "ambiguous",
+  "note": "Too faint"
+ },
+ "budget_line:12": {
+  "verdict": "correct"
+ },
+ "budget_line:13": {
+  "verdict": "correct"
+ },
+ "budget_line:14": {
+  "verdict": "correct"
+ },
+ "budget_line:15": {
+  "verdict": "correct"
+ },
+ "budget_line:16": {
+  "verdict": "correct"
+ },
+ "budget_line:17": {
+  "verdict": "correct"
+ },
+ "budget_line:18": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:19": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:20": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:21": {
+  "verdict": "correct"
+ },
+ "budget_line:22": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:23": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:24": {
+  "verdict": "correct",
+  "true_family": "isoquant_isocost"
+ },
+ "keynesian_cross:51": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:52": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:53": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:54": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:55": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:56": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:57": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:58": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:59": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:60": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:61": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:62": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:63": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:64": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:65": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:66": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:67": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:68": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:69": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:70": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:71": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:72": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:73": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:74": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "keynesian_cross:50": {
+  "verdict": "correct",
+  "true_family": "is_lm",
+  "note": "IS derivation I(r)=S(Y,r)"
+ },
+ "elasticity:50": {
+  "verdict": "correct"
+ },
+ "elasticity:51": {
+  "verdict": "correct"
+ },
+ "elasticity:52": {
+  "verdict": "correct"
+ },
+ "elasticity:53": {
+  "verdict": "correct"
+ },
+ "elasticity:54": {
+  "verdict": "correct"
+ },
+ "elasticity:55": {
+  "verdict": "correct"
+ },
+ "elasticity:56": {
+  "verdict": "correct"
+ },
+ "elasticity:57": {
+  "verdict": "correct"
+ },
+ "elasticity:58": {
+  "verdict": "correct"
+ },
+ "elasticity:59": {
+  "verdict": "correct"
+ },
+ "elasticity:60": {
+  "verdict": "correct"
+ },
+ "elasticity:61": {
+  "verdict": "correct"
+ },
+ "elasticity:62": {
+  "verdict": "ambiguous",
+  "note": "Mixed supply curves with ED<0, unclear"
+ },
+ "elasticity:63": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "elasticity:64": {
+  "verdict": "correct"
+ },
+ "elasticity:65": {
+  "verdict": "correct"
+ },
+ "elasticity:66": {
+  "verdict": "correct"
+ },
+ "elasticity:67": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "elasticity:68": {
+  "verdict": "correct"
+ },
+ "elasticity:69": {
+  "verdict": "correct"
+ },
+ "elasticity:70": {
+  "verdict": "correct"
+ },
+ "elasticity:71": {
+  "verdict": "correct"
+ },
+ "elasticity:72": {
+  "verdict": "correct"
+ },
+ "elasticity:73": {
+  "verdict": "correct"
+ },
+ "elasticity:74": {
+  "verdict": "correct"
+ },
+ "price_control:25": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:26": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:27": {
+  "verdict": "correct"
+ },
+ "price_control:28": {
+  "verdict": "correct"
+ },
+ "price_control:29": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:30": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:31": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:32": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:33": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:34": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:35": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:36": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:37": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:38": {
+  "verdict": "ambiguous",
+  "note": "Bar table, not a graph"
+ },
+ "price_control:39": {
+  "verdict": "ambiguous",
+  "note": "Bar table, not a graph"
+ },
+ "price_control:40": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:41": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:42": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:43": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "price_control:44": {
+  "verdict": "correct"
+ },
+ "price_control:45": {
+  "verdict": "correct"
+ },
+ "price_control:46": {
+  "verdict": "correct"
+ },
+ "price_control:47": {
+  "verdict": "correct"
+ },
+ "price_control:48": {
+  "verdict": "correct"
+ },
+ "price_control:49": {
+  "verdict": "correct"
+ },
+ "money_market:0": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:1": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:2": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:3": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:4": {
+  "verdict": "correct",
+  "true_family": "loanable_funds"
+ },
+ "money_market:5": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:6": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:7": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:8": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:9": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:10": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:11": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:12": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:13": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:14": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:15": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:16": {
+  "verdict": "off_topic",
+  "note": "photo / drawing / flowchart / data chart / text"
+ },
+ "money_market:17": {
+  "verdict": "correct",
+  "true_family": "loanable_funds"
+ },
+ "money_market:18": {
+  "verdict": "ambiguous",
+  "note": "Nonstandard"
+ },
+ "money_market:19": {
+  "verdict": "correct"
+ },
+ "money_market:20": {
+  "verdict": "ambiguous",
+  "note": "Nonstandard"
+ },
+ "money_market:21": {
+  "verdict": "correct"
+ },
+ "money_market:22": {
+  "verdict": "correct"
+ },
+ "money_market:23": {
+  "verdict": "correct"
+ },
+ "money_market:24": {
+  "verdict": "correct"
+ },
+ "solow_growth:0": {
+  "verdict": "correct"
+ },
+ "solow_growth:1": {
+  "verdict": "correct"
+ },
+ "solow_growth:2": {
+  "verdict": "correct"
+ },
+ "solow_growth:3": {
+  "verdict": "correct"
+ },
+ "solow_growth:4": {
+  "verdict": "correct"
+ },
+ "solow_growth:5": {
+  "verdict": "correct"
+ },
+ "solow_growth:6": {
+  "verdict": "correct"
+ },
+ "solow_growth:7": {
+  "verdict": "correct"
+ },
+ "solow_growth:8": {
+  "verdict": "ambiguous",
+  "note": "Small multi-panel growth accounting"
+ },
+ "solow_growth:9": {
+  "verdict": "correct"
+ },
+ "solow_growth:10": {
+  "verdict": "correct"
+ },
+ "solow_growth:11": {
+  "verdict": "correct"
+ },
+ "solow_growth:12": {
+  "verdict": "correct"
+ },
+ "solow_growth:13": {
+  "verdict": "correct"
+ },
+ "solow_growth:14": {
+  "verdict": "correct"
+ },
+ "solow_growth:15": {
+  "verdict": "correct"
+ },
+ "solow_growth:16": {
+  "verdict": "correct"
+ },
+ "solow_growth:17": {
+  "verdict": "correct"
+ },
+ "solow_growth:18": {
+  "verdict": "correct"
+ },
+ "solow_growth:19": {
+  "verdict": "correct"
+ },
+ "solow_growth:20": {
+  "verdict": "correct"
+ },
+ "solow_growth:21": {
+  "verdict": "correct"
+ },
+ "solow_growth:22": {
+  "verdict": "correct"
+ },
+ "externality:0": {
+  "verdict": "ambiguous",
+  "note": "Concept flow diagram"
+ },
+ "externality:1": {
+  "verdict": "correct"
+ },
+ "externality:2": {
+  "verdict": "correct"
+ },
+ "externality:3": {
+  "verdict": "correct"
+ },
+ "externality:4": {
+  "verdict": "correct"
+ },
+ "externality:5": {
+  "verdict": "correct"
+ },
+ "externality:6": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "externality:7": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "externality:8": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "externality:9": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "externality:10": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "externality:11": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:12": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:13": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:14": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:15": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:16": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:17": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:18": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:19": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "network externality"
+ },
+ "externality:20": {
+  "verdict": "correct"
+ },
+ "laffer_curve:0": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "Rahn curve"
+ },
+ "laffer_curve:1": {
+  "verdict": "correct"
+ },
+ "laffer_curve:2": {
+  "verdict": "correct"
+ },
+ "laffer_curve:3": {
+  "verdict": "correct"
+ },
+ "laffer_curve:4": {
+  "verdict": "correct"
+ },
+ "laffer_curve:5": {
+  "verdict": "correct"
+ },
+ "laffer_curve:6": {
+  "verdict": "correct"
+ },
+ "laffer_curve:7": {
+  "verdict": "correct"
+ },
+ "laffer_curve:8": {
+  "verdict": "correct"
+ },
+ "laffer_curve:9": {
+  "verdict": "correct"
+ },
+ "laffer_curve:10": {
+  "verdict": "correct"
+ },
+ "laffer_curve:11": {
+  "verdict": "correct"
+ },
+ "laffer_curve:12": {
+  "verdict": "correct"
+ },
+ "laffer_curve:13": {
+  "verdict": "correct"
+ },
+ "laffer_curve:14": {
+  "verdict": "correct"
+ },
+ "laffer_curve:15": {
+  "verdict": "correct"
+ },
+ "laffer_curve:16": {
+  "verdict": "correct"
+ },
+ "laffer_curve:17": {
+  "verdict": "correct"
+ },
+ "laffer_curve:18": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:0": {
+  "verdict": "correct"
+ },
+ "trade:1": {
+  "verdict": "ambiguous",
+  "note": "Labeled quota but shows excess demand at a fixed price"
+ },
+ "trade:2": {
+  "verdict": "correct"
+ },
+ "trade:3": {
+  "verdict": "ambiguous",
+  "note": "Zigzag CS sketch"
+ },
+ "trade:4": {
+  "verdict": "correct",
+  "true_family": "monopoly",
+  "note": "two-part tariff"
+ },
+ "trade:5": {
+  "verdict": "correct",
+  "true_family": "monopoly",
+  "note": "two-part tariff"
+ },
+ "trade:6": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:7": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:8": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:9": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:10": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:11": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:12": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:13": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:14": {
+  "verdict": "correct",
+  "true_family": "monopoly",
+  "note": "two-part tariff"
+ },
+ "trade:15": {
+  "verdict": "correct",
+  "true_family": "monopoly",
+  "note": "two-part tariff"
+ },
+ "trade:16": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "trade:17": {
+  "verdict": "off_topic",
+  "note": "map / photo / infographic / data chart"
+ },
+ "supply_demand:200": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:201": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:202": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:203": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:204": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:205": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:206": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:207": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:208": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:209": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:210": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "supply_demand:211": {
+  "verdict": "correct",
+  "note": "perfectly inelastic supply"
+ },
+ "ppf:75": {
+  "verdict": "correct"
+ },
+ "ppf:76": {
+  "verdict": "correct"
+ },
+ "ppf:77": {
+  "verdict": "correct"
+ },
+ "ppf:78": {
+  "verdict": "correct"
+ },
+ "ppf:79": {
+  "verdict": "correct"
+ },
+ "ppf:80": {
+  "verdict": "correct"
+ },
+ "ppf:81": {
+  "verdict": "correct"
+ },
+ "ppf:82": {
+  "verdict": "correct"
+ },
+ "ppf:83": {
+  "verdict": "correct"
+ },
+ "ppf:84": {
+  "verdict": "correct"
+ },
+ "ppf:85": {
+  "verdict": "correct"
+ },
+ "ppf:86": {
+  "verdict": "correct"
+ },
+ "ppf:87": {
+  "verdict": "correct"
+ },
+ "ppf:88": {
+  "verdict": "correct"
+ },
+ "ppf:89": {
+  "verdict": "correct"
+ },
+ "ppf:90": {
+  "verdict": "correct"
+ },
+ "ppf:91": {
+  "verdict": "correct"
+ },
+ "ppf:92": {
+  "verdict": "correct"
+ },
+ "ppf:93": {
+  "verdict": "correct"
+ },
+ "ppf:94": {
+  "verdict": "correct"
+ },
+ "ppf:95": {
+  "verdict": "correct"
+ },
+ "ppf:96": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:75": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:76": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:77": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:78": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:79": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:80": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:81": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:82": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:83": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:84": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:85": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:86": {
+  "verdict": "correct"
+ },
+ "lorenz_curve:87": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "lorenz_curve:88": {
+  "verdict": "off_topic",
+  "note": "data chart / photo / infographic"
+ },
+ "is_lm:50": {
+  "verdict": "correct"
+ },
+ "is_lm:51": {
+  "verdict": "correct"
+ },
+ "is_lm:52": {
+  "verdict": "correct"
+ },
+ "is_lm:53": {
+  "verdict": "correct"
+ },
+ "is_lm:54": {
+  "verdict": "correct"
+ },
+ "is_lm:55": {
+  "verdict": "correct"
+ },
+ "is_lm:56": {
+  "verdict": "correct"
+ },
+ "is_lm:57": {
+  "verdict": "correct"
+ },
+ "is_lm:58": {
+  "verdict": "correct"
+ },
+ "is_lm:59": {
+  "verdict": "correct"
+ },
+ "is_lm:60": {
+  "verdict": "correct",
+  "true_family": "keynesian_cross"
+ },
+ "is_lm:61": {
+  "verdict": "correct",
+  "true_family": "money_market"
+ },
+ "is_lm:62": {
+  "verdict": "correct"
+ },
+ "consumer_optimum:50": {
+  "verdict": "correct"
+ },
+ "consumer_optimum:51": {
+  "verdict": "correct"
+ },
+ "consumer_optimum:52": {
+  "verdict": "correct"
+ },
+ "consumer_optimum:53": {
+  "verdict": "ambiguous",
+  "note": "Partial / historical sketch"
+ },
+ "consumer_optimum:54": {
+  "verdict": "correct"
+ },
+ "consumer_optimum:55": {
+  "verdict": "correct"
+ },
+ "consumer_optimum:56": {
+  "verdict": "correct"
+ },
+ "consumer_optimum:57": {
+  "verdict": "correct"
+ },
+ "consumer_optimum:58": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "consumer_optimum:59": {
+  "verdict": "correct",
+  "true_family": "utility_function",
+  "note": "prospect-theory value function"
+ },
+ "consumer_optimum:60": {
+  "verdict": "ambiguous",
+  "note": "Partial / historical sketch"
+ },
+ "consumer_optimum:61": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "circular_flow:50": {
+  "verdict": "correct"
+ },
+ "circular_flow:51": {
+  "verdict": "correct"
+ },
+ "circular_flow:52": {
+  "verdict": "correct"
+ },
+ "circular_flow:53": {
+  "verdict": "correct"
+ },
+ "circular_flow:54": {
+  "verdict": "correct"
+ },
+ "circular_flow:55": {
+  "verdict": "correct"
+ },
+ "circular_flow:56": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "circular_flow:57": {
+  "verdict": "correct"
+ },
+ "circular_flow:58": {
+  "verdict": "ambiguous",
+  "note": "Too small to read"
+ },
+ "circular_flow:59": {
+  "verdict": "correct"
+ },
+ "circular_flow:60": {
+  "verdict": "correct"
+ },
+ "circular_flow:61": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "monopoly:25": {
+  "verdict": "correct"
+ },
+ "monopoly:26": {
+  "verdict": "correct"
+ },
+ "monopoly:27": {
+  "verdict": "correct"
+ },
+ "monopoly:28": {
+  "verdict": "correct"
+ },
+ "monopoly:29": {
+  "verdict": "correct"
+ },
+ "monopoly:30": {
+  "verdict": "correct"
+ },
+ "monopoly:31": {
+  "verdict": "correct"
+ },
+ "monopoly:32": {
+  "verdict": "ambiguous",
+  "note": "Unlabeled curves"
+ },
+ "monopoly:33": {
+  "verdict": "correct"
+ },
+ "monopoly:34": {
+  "verdict": "correct"
+ },
+ "monopoly:35": {
+  "verdict": "correct"
+ },
+ "phillips_curve:25": {
+  "verdict": "correct"
+ },
+ "phillips_curve:26": {
+  "verdict": "ambiguous",
+  "note": "Empirical data scatter"
+ },
+ "phillips_curve:27": {
+  "verdict": "ambiguous",
+  "note": "Empirical data scatter"
+ },
+ "phillips_curve:28": {
+  "verdict": "correct"
+ },
+ "phillips_curve:29": {
+  "verdict": "correct"
+ },
+ "phillips_curve:30": {
+  "verdict": "correct"
+ },
+ "phillips_curve:31": {
+  "verdict": "ambiguous",
+  "note": "Empirical data scatter"
+ },
+ "phillips_curve:32": {
+  "verdict": "correct"
+ },
+ "phillips_curve:33": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:1": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:2": {
+  "verdict": "correct",
+  "true_family": "edgeworth_box"
+ },
+ "other_curve:3": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:4": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:5": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:6": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:7": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:8": {
+  "verdict": "correct",
+  "true_family": "business_cycle"
+ },
+ "other_curve:9": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:10": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:11": {
+  "verdict": "correct",
+  "true_family": "ppf"
+ },
+ "other_curve:12": {
+  "verdict": "correct",
+  "true_family": "trade",
+  "note": "offer curve"
+ },
+ "other_curve:13": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:14": {
+  "verdict": "ambiguous",
+  "note": "Unlabeled"
+ },
+ "other_curve:15": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:16": {
+  "verdict": "off_topic",
+  "note": "non-economics chart / photo / table"
+ },
+ "other_curve:17": {
+  "verdict": "correct",
+  "true_family": "ppf"
+ },
+ "utility_function:0": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "utility_function:1": {
+  "verdict": "correct"
+ },
+ "utility_function:2": {
+  "verdict": "correct"
+ },
+ "utility_function:3": {
+  "verdict": "correct"
+ },
+ "utility_function:4": {
+  "verdict": "ambiguous",
+  "note": "IC crosses budget line twice (non-convex preferences illustration)"
+ },
+ "utility_function:5": {
+  "verdict": "correct"
+ },
+ "utility_function:6": {
+  "verdict": "correct"
+ },
+ "utility_function:7": {
+  "verdict": "correct"
+ },
+ "utility_function:8": {
+  "verdict": "correct"
+ },
+ "utility_function:9": {
+  "verdict": "ambiguous",
+  "note": "Circular indifference curve (bliss point)"
+ },
+ "utility_function:10": {
+  "verdict": "correct"
+ },
+ "utility_function:11": {
+  "verdict": "correct"
+ },
+ "utility_function:12": {
+  "verdict": "correct"
+ },
+ "utility_function:13": {
+  "verdict": "correct"
+ },
+ "utility_function:14": {
+  "verdict": "correct"
+ },
+ "utility_function:15": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:0": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:1": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:2": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:3": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:4": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:5": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:6": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:7": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:8": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:9": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:10": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:11": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:12": {
+  "verdict": "correct"
+ },
+ "income_consumption_curve:13": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:25": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:26": {
+  "verdict": "correct",
+  "true_family": "per_unit_tax"
+ },
+ "consumer_producer_surplus:27": {
+  "verdict": "correct",
+  "true_family": "price_control"
+ },
+ "consumer_producer_surplus:28": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:29": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:30": {
+  "verdict": "ambiguous",
+  "note": "Complex fair-trade diagram"
+ },
+ "consumer_producer_surplus:31": {
+  "verdict": "correct"
+ },
+ "consumer_producer_surplus:32": {
+  "verdict": "correct"
+ },
+ "budget_line:28": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "budget_line:29": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "budget_line:30": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "budget_line:31": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "budget_line:25": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:26": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "budget_line:27": {
+  "verdict": "correct",
+  "true_family": "consumer_optimum"
+ },
+ "keynesian_cross:75": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:76": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:77": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:78": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:79": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:80": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:81": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:82": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:83": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:84": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:85": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:86": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:87": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:88": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:89": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:90": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:91": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "keynesian_cross:92": {
+  "verdict": "off_topic",
+  "note": "photo / table / icon / data chart"
+ },
+ "other_curve:0": {
+  "verdict": "incorrect",
+  "true_family": "supply_demand",
+  "error_type": "curves_mislabeled",
+  "severity": "major",
+  "highlight": [
+   "Demande",
+   "Offre_1",
+   "Offre_2"
+  ],
+  "explanation": "The upward-sloping curve is labeled Demande and the downward-sloping curves Offre 1 / Offre 2. Demand slopes down and supply slopes up, so the labels are swapped. (The shift shown, lower P and lower Q, is a decrease in demand.)",
+  "fix": "Label the upward-sloping line Offre and the two downward-sloping lines Demande 1 and Demande 2."
+ },
+ "ad_ia:0": {
+  "verdict": "correct"
+ },
+ "ad_ia:1": {
+  "verdict": "correct"
+ },
+ "ad_ia:2": {
+  "verdict": "correct"
+ },
+ "ad_ia:3": {
+  "verdict": "correct"
+ },
+ "ad_ia:4": {
+  "verdict": "correct"
+ },
+ "ad_ia:5": {
+  "verdict": "correct"
+ },
+ "ad_ia:6": {
+  "verdict": "ambiguous",
+  "note": "Flowchart"
+ },
+ "engel_curve:0": {
+  "verdict": "ambiguous",
+  "note": "Empirical scatter"
+ },
+ "engel_curve:1": {
+  "verdict": "correct"
+ },
+ "engel_curve:2": {
+  "verdict": "correct"
+ },
+ "engel_curve:3": {
+  "verdict": "correct"
+ },
+ "engel_curve:4": {
+  "verdict": "correct"
+ },
+ "engel_curve:5": {
+  "verdict": "correct"
+ },
+ "engel_curve:6": {
+  "verdict": "correct"
+ },
+ "engel_curve:7": {
+  "verdict": "correct"
+ },
+ "engel_curve:8": {
+  "verdict": "correct"
+ },
+ "engel_curve:9": {
+  "verdict": "correct"
+ },
+ "engel_curve:10": {
+  "verdict": "correct"
+ },
+ "price_discrimination:0": {
+  "verdict": "correct"
+ },
+ "price_discrimination:1": {
+  "verdict": "correct"
+ },
+ "price_discrimination:2": {
+  "verdict": "correct"
+ },
+ "price_discrimination:3": {
+  "verdict": "correct"
+ },
+ "price_discrimination:4": {
+  "verdict": "correct"
+ },
+ "price_discrimination:5": {
+  "verdict": "correct"
+ },
+ "price_discrimination:6": {
+  "verdict": "correct"
+ },
+ "price_discrimination:7": {
+  "verdict": "correct"
+ },
+ "price_discrimination:8": {
+  "verdict": "correct"
+ },
+ "price_discrimination:9": {
+  "verdict": "ambiguous",
+  "note": "Too small"
+ },
+ "price_discrimination:10": {
+  "verdict": "correct"
+ },
+ "production_function:0": {
+  "verdict": "correct"
+ },
+ "production_function:1": {
+  "verdict": "correct"
+ },
+ "production_function:2": {
+  "verdict": "correct"
+ },
+ "production_function:3": {
+  "verdict": "correct"
+ },
+ "production_function:4": {
+  "verdict": "correct"
+ },
+ "production_function:5": {
+  "verdict": "correct"
+ },
+ "production_function:6": {
+  "verdict": "correct"
+ },
+ "production_function:7": {
+  "verdict": "correct"
+ },
+ "production_function:8": {
+  "verdict": "correct"
+ },
+ "production_function:9": {
+  "verdict": "correct"
+ },
+ "production_function:10": {
+  "verdict": "correct"
+ },
+ "production_function:11": {
+  "verdict": "correct"
+ },
+ "production_function:12": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:0": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:1": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:2": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:3": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:4": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:5": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:6": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:7": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:8": {
+  "verdict": "correct"
+ },
+ "isoquant_isocost:9": {
+  "verdict": "correct"
+ },
+ "beveridge_curve:0": {
+  "verdict": "correct"
+ },
+ "beveridge_curve:1": {
+  "verdict": "correct"
+ },
+ "beveridge_curve:2": {
+  "verdict": "ambiguous",
+  "note": "Empirical data path"
+ },
+ "beveridge_curve:3": {
+  "verdict": "correct"
+ },
+ "beveridge_curve:4": {
+  "verdict": "correct"
+ },
+ "is_mp:0": {
+  "verdict": "correct"
+ },
+ "is_mp:1": {
+  "verdict": "correct"
+ },
+ "is_mp:2": {
+  "verdict": "correct"
+ },
+ "is_mp:3": {
+  "verdict": "correct"
+ },
+ "is_mp:4": {
+  "verdict": "correct"
+ },
+ "is_mp:5": {
+  "verdict": "correct"
+ },
+ "is_mp:6": {
+  "verdict": "correct"
+ },
+ "is_mp:7": {
+  "verdict": "correct"
+ },
+ "j_curve:0": {
+  "verdict": "correct"
+ },
+ "j_curve:1": {
+  "verdict": "correct"
+ },
+ "j_curve:2": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "private-equity J-curve"
+ },
+ "j_curve:3": {
+  "verdict": "off_topic",
+  "note": "TFR vs HDI scatter"
+ },
+ "j_curve:4": {
+  "verdict": "correct"
+ },
+ "j_curve:5": {
+  "verdict": "correct"
+ },
+ "j_curve:6": {
+  "verdict": "correct",
+  "true_family": "other_curve",
+  "note": "private-equity J-curve"
+ },
+ "monopolistic_competition:0": {
+  "verdict": "correct"
+ },
+ "monopolistic_competition:1": {
+  "verdict": "correct"
+ },
+ "monopolistic_competition:2": {
+  "verdict": "correct"
+ },
+ "monopolistic_competition:3": {
+  "verdict": "correct"
+ },
+ "monopolistic_competition:4": {
+  "verdict": "correct"
+ },
+ "monopolistic_competition:5": {
+  "verdict": "correct"
+ },
+ "monopolistic_competition:6": {
+  "verdict": "correct"
+ },
+ "monopsony:0": {
+  "verdict": "correct"
+ },
+ "monopsony:1": {
+  "verdict": "correct"
+ },
+ "monopsony:2": {
+  "verdict": "correct"
+ },
+ "monopsony:3": {
+  "verdict": "correct"
+ },
+ "monopsony:4": {
+  "verdict": "correct"
+ },
+ "monopsony:5": {
+  "verdict": "correct"
+ },
+ "monopsony:6": {
+  "verdict": "correct"
+ },
+ "oligopoly:0": {
+  "verdict": "correct"
+ },
+ "oligopoly:1": {
+  "verdict": "correct"
+ },
+ "oligopoly:2": {
+  "verdict": "correct"
+ },
+ "oligopoly:3": {
+  "verdict": "correct"
+ },
+ "oligopoly:4": {
+  "verdict": "correct"
+ },
+ "oligopoly:5": {
+  "verdict": "correct"
+ },
+ "oligopoly:6": {
+  "verdict": "correct"
+ },
+ "marginal_utility:0": {
+  "verdict": "correct"
+ },
+ "marginal_utility:1": {
+  "verdict": "correct"
+ },
+ "marginal_utility:2": {
+  "verdict": "correct"
+ },
+ "marginal_utility:3": {
+  "verdict": "correct"
+ },
+ "negative_externality:0": {
+  "verdict": "correct"
+ },
+ "negative_externality:1": {
+  "verdict": "correct"
+ },
+ "negative_externality:2": {
+  "verdict": "correct"
+ },
+ "negative_externality:3": {
+  "verdict": "correct"
+ },
+ "negative_externality:4": {
+  "verdict": "correct"
+ },
+ "short_run_production:0": {
+  "verdict": "correct"
+ },
+ "short_run_production:1": {
+  "verdict": "correct"
+ },
+ "short_run_production:2": {
+  "verdict": "correct"
+ },
+ "short_run_production:3": {
+  "verdict": "correct"
+ },
+ "short_run_production:4": {
+  "verdict": "off_topic",
+  "note": "non-economics chart"
+ },
+ "elasticity:75": {
+  "verdict": "correct"
+ },
+ "elasticity:77": {
+  "verdict": "correct"
+ },
+ "elasticity:76": {
+  "verdict": "correct",
+  "true_family": "engel_curve"
+ },
+ "money_market:25": {
+  "verdict": "correct"
+ },
+ "money_market:26": {
+  "verdict": "off_topic",
+  "note": "non-economics chart"
+ },
+ "money_market:27": {
+  "verdict": "off_topic",
+  "note": "non-economics chart"
+ },
+ "price_control:50": {
+  "verdict": "correct"
+ },
+ "price_control:51": {
+  "verdict": "correct"
+ },
+ "price_control:52": {
+  "verdict": "correct"
+ },
+ "yield_curve:0": {
+  "verdict": "correct",
+  "note": "normal vs inverted yield curve"
  }
 }
