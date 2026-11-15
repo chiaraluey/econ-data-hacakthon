@@ -11,9 +11,11 @@ GENERIC = {
     "axis_labels_swapped": "Axis labels swapped",
     "missing_axis_labels": "Axes not labeled",
     "missing_curve_labels": "Curves not labeled",
+    "curve_labels_swapped": "Two different curves have each other's labels",
 }
 
 
+NO_CURVE_SWAP = {"cost_curves", "is_lm", "short_run_production", "perfect_elasticity", "elasticity_comparison", "solow_growth"}
 NO_AXIS_SWAP = {"ppf", "ppf_shift", "comparative_advantage", "consumer_optimum", "budget_line_shift", "isoquant_isocost", "phillips_curve"}
 
 
@@ -32,13 +34,21 @@ def apply_generic(s, err):
         if len(cs) < 2: return None
         for e in cs: e["label"] = None
         s.set_error(err, [e["id"] for e in cs], "None of the curves are labeled, so it is ambiguous which is which.", "Label every curve.", severity="minor")
+    elif err == "curve_labels_swapped":
+        if s.gtype in NO_CURVE_SWAP: return None
+        cs = [e for e in s.els if e["kind"] == "curve" and e["label"]]
+        pair = next(((a, b) for i, a in enumerate(cs) for b in cs[i + 1:] if a["role"] != b["role"] and a["label"] != b["label"]), None)
+        if pair is None: return None
+        a, b = pair; la, lb = a["label"], b["label"]; a["label"], b["label"] = lb, la
+        s.set_error(err, [a["id"], b["id"]], f"The labels '{la}' and '{lb}' are on the wrong curves: the curve drawn as {a['role'].replace('_', ' ')} is labeled '{lb}', and the curve drawn as {b['role'].replace('_', ' ')} is labeled '{la}'.",
+                    f"Swap the labels back: '{la}' goes on the {a['role'].replace('_', ' ')} curve and '{lb}' on the {b['role'].replace('_', ' ')} curve.")
     return s
 
 
 def build_and_render(gtype, seed, err, out):
     meta = REG[gtype]
     rng = np.random.default_rng(seed)
-    if err in GENERIC:
+    if err in GENERIC and err not in meta["errors"]:
         base = meta["fn"](rng, None)
         s = apply_generic(base, err)
         if s is None: return None
@@ -105,7 +115,7 @@ if __name__ == "__main__":
     types = [a.only] if a.only else sorted(REG)
     jobs = []
     for g in types:
-        errs = [None] + list(REG[g]["errors"]) + list(GENERIC)
+        errs = [None] + list(REG[g]["errors"]) + [e for e in GENERIC if e not in REG[g]["errors"]]
         for i in range(a.per):
             seed = int(hashlib.md5(f"{g}{i}".encode()).hexdigest()[:7], 16)
             jobs += [(g, seed, e, a.out) for e in errs if not (e in GENERIC and i % 3)]

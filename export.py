@@ -6,7 +6,7 @@ Output (export/):
   release/*.tar      image bundles (uploaded as GitHub release assets, not committed)
 Image paths in records are relative to an images root that contains synthetic/, real/, openstax/.
 """
-import glob, gzip, hashlib, json, os, sys, tarfile, collections
+import gzip, hashlib, json, os, sys, tarfile, collections
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -20,9 +20,17 @@ def boxes(rec, ids):
     return [by[i].get("bbox") or by[i].get("label_bbox") for i in ids if i in by and (by[i].get("bbox") or by[i].get("label_bbox"))]
 
 
+def synthetic_records():
+    manifest = os.path.join(D, "synthetic/manifest.jsonl")
+    with open(manifest, encoding="utf-8") as f:
+        for line in f:
+            rid = json.loads(line)["id"]
+            with open(os.path.join(D, "synthetic/annotations", rid + ".json"), encoding="utf-8") as annotation:
+                yield json.load(annotation)
+
+
 def synthetic():
-    for f in sorted(glob.glob(os.path.join(D, "synthetic/annotations/*.json"))):
-        r = json.load(open(f))
+    for r in synthetic_records():
         err = None
         if r.get("error"):
             e = r["error"]
@@ -44,6 +52,16 @@ def synthetic():
             "author": "econ-graphs synthetic generator", "source_page": None, "original_url": None,
             "caption": None, "alt_text": None, "review": {"method": "generated"},
         }
+
+
+def synthetic_image_parts():
+    paths = [os.path.join(D, "synthetic", r["image"]) for r in synthetic_records()]
+    parts, totals = [[], []], [0, 0]
+    for path in sorted(paths, key=lambda p: (-os.path.getsize(p), p)):
+        part = min(range(2), key=lambda i: totals[i])
+        parts[part].append(path)
+        totals[part] += os.path.getsize(path)
+    return [sorted(part) for part in parts]
 
 
 def size(p):
@@ -90,11 +108,23 @@ def main(tars=True):
     sha = hashlib.sha256(open(rp, "rb").read()).hexdigest()
     assets = {}
     if tars:
-        for sub in ("synthetic", "real", "openstax"):
+        for i, paths in enumerate(synthetic_image_parts(), 1):
+            name = f"images-synthetic-{i}.tar"
+            t = os.path.join(OUT, "release", name)
+            with tarfile.open(t, "w") as tf:
+                for path in paths:
+                    tf.add(path, arcname=os.path.relpath(path, D), recursive=False)
+            assets[name] = os.path.getsize(t)
+            if assets[name] >= 1_900_000_000:
+                raise ValueError(f"{name} exceeds the 1.9 GB asset limit")
+        for sub in ("real", "openstax"):
             t = os.path.join(OUT, "release", f"images-{sub}.tar")
             with tarfile.open(t, "w") as tf:
                 tf.add(os.path.join(D, sub, "images"), arcname=f"{sub}/images")
             assets[f"images-{sub}.tar"] = os.path.getsize(t)
+        old_synthetic_tar = os.path.join(OUT, "release", "images-synthetic.tar")
+        if os.path.exists(old_synthetic_tar):
+            os.remove(old_synthetic_tar)
     man = {"schema_version": SCHEMA_VERSION, "records_file": "records.jsonl.gz", "records_sha256": sha,
            "counts": {k: dict(v) for k, v in stats.items()}, "total": sum(sum(v.values()) for v in stats.values()),
            "image_assets": assets or None}

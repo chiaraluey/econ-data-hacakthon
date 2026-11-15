@@ -1,11 +1,11 @@
 {
  "schema_version": "1.0",
  "records_file": "records.jsonl.gz",
- "records_sha256": "fd780350076dcbd588918eba5cf506045befc42adcddfaf8c8e78ffc787a70dd",
+ "records_sha256": "1d0c2be40594e16fecf9ec9abfec47d758b8939a17f63c2c490d46ea1b7c0095",
  "counts": {
   "synthetic": {
-   "incorrect": 5362,
-   "correct": 1640
+   "correct": 4100,
+   "incorrect": 14174
   },
   "wikimedia": {
    "correct": 1216,
@@ -17,9 +17,10 @@
    "unreviewed": 317
   }
  },
- "total": 9181,
+ "total": 20453,
  "image_assets": {
-  "images-synthetic.tar": 881346560,
+  "images-synthetic-1.tar": 1154037760,
+  "images-synthetic-2.tar": 1154048000,
   "images-real.tar": 126443520,
   "images-openstax.tar": 45690880
  }

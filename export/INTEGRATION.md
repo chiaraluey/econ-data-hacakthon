@@ -6,7 +6,7 @@ Everything is in one file, `export/records.jsonl.gz`: one JSON record per graph 
 
 ```bash
 git clone https://github.com/chiaraluey/econ-data-hacakthon.git && cd econ-data-hacakthon
-gh release download data-v1 -D images_dl        # images-synthetic.tar, images-real.tar, images-openstax.tar, model.pt
+gh release download data-v2 -D images_dl        # images-synthetic-1.tar, images-synthetic-2.tar, images-real.tar, images-openstax.tar, model.pt
 mkdir -p images && for t in images_dl/images-*.tar; do tar -xf "$t" -C images; done
 python3 export/loader.py export/records.jsonl.gz # prints counts by source and verdict
 ```

@@ -185,6 +185,15 @@
     "sras"
    ]
   },
+  "ad_as_long_run/curve_labels_swapped": {
+   "explanation": "The labels 'LRAS' and 'AD' are on the wrong curves: the curve drawn as lras is labeled 'AD', and the curve drawn as aggregate demand is labeled 'LRAS'.",
+   "fix": "Swap the labels back: 'LRAS' goes on the lras curve and 'AD' on the aggregate demand curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "aggregate_demand",
+    "lras"
+   ]
+  },
   "ad_as_output_gap/gap_mislabeled": {
    "explanation": "Output Y₂ is above full employment, which is a inflationary gap.",
    "fix": "Relabel it 'Inflationary gap'.",
@@ -223,6 +232,15 @@
    "severity": "minor",
    "highlight_roles": [
     "aggregate_demand",
+    "lras",
+    "sras"
+   ]
+  },
+  "ad_as_output_gap/curve_labels_swapped": {
+   "explanation": "The labels 'LRAS' and 'SRAS' are on the wrong curves: the curve drawn as lras is labeled 'SRAS', and the curve drawn as sras is labeled 'LRAS'.",
+   "fix": "Swap the labels back: 'LRAS' goes on the lras curve and 'SRAS' on the sras curve.",
+   "severity": "major",
+   "highlight_roles": [
     "lras",
     "sras"
    ]
@@ -353,6 +371,15 @@
     "indifference_curve"
    ]
   },
+  "consumer_optimum/curve_labels_swapped": {
+   "explanation": "The labels 'Budget line' and 'IC₁' are on the wrong curves: the curve drawn as budget is labeled 'IC₁', and the curve drawn as indifference curve is labeled 'Budget line'.",
+   "fix": "Swap the labels back: 'Budget line' goes on the budget curve and 'IC₁' on the indifference curve curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "budget",
+    "indifference_curve"
+   ]
+  },
   "consumer_producer_surplus/cs_ps_swapped": {
    "explanation": "The labels are reversed. Consumer surplus is the triangle under demand and above price; producer surplus is above supply and below price.",
    "fix": "Label the upper triangle CS and the lower triangle PS.",
@@ -389,6 +416,15 @@
    "explanation": "None of the curves are labeled, so it is ambiguous which is which.",
    "fix": "Label every curve.",
    "severity": "minor",
+   "highlight_roles": [
+    "demand",
+    "supply"
+   ]
+  },
+  "consumer_producer_surplus/curve_labels_swapped": {
+   "explanation": "The labels 'D' and 'S' are on the wrong curves: the curve drawn as demand is labeled 'S', and the curve drawn as supply is labeled 'D'.",
+   "fix": "Swap the labels back: 'D' goes on the demand curve and 'S' on the supply curve.",
+   "severity": "major",
    "highlight_roles": [
     "demand",
     "supply"
@@ -498,6 +534,15 @@
     "supply"
    ]
   },
+  "demand_shift/curve_labels_swapped": {
+   "explanation": "The labels 'D₁' and 'S' are on the wrong curves: the curve drawn as demand is labeled 'S', and the curve drawn as supply is labeled 'D₁'.",
+   "fix": "Swap the labels back: 'D₁' goes on the demand curve and 'S' on the supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
+    "supply"
+   ]
+  },
   "elasticity_comparison/elasticity_labels_swapped": {
    "explanation": "The labels are reversed. Through the same point, the steeper demand curve is relatively inelastic and the flatter one relatively elastic.",
    "fix": "Label the steep curve inelastic and the flat curve elastic.",
@@ -567,6 +612,15 @@
    "explanation": "None of the curves are labeled, so it is ambiguous which is which.",
    "fix": "Label every curve.",
    "severity": "minor",
+   "highlight_roles": [
+    "currency_demand",
+    "currency_supply"
+   ]
+  },
+  "fx_market/curve_labels_swapped": {
+   "explanation": "The labels 'D¥₁' and 'S¥' are on the wrong curves: the curve drawn as currency demand is labeled 'S¥', and the curve drawn as currency supply is labeled 'D¥₁'.",
+   "fix": "Swap the labels back: 'D¥₁' goes on the currency demand curve and 'S¥' on the currency supply curve.",
+   "severity": "major",
    "highlight_roles": [
     "currency_demand",
     "currency_supply"
@@ -654,6 +708,15 @@
     "isoquant"
    ]
   },
+  "isoquant_isocost/curve_labels_swapped": {
+   "explanation": "The labels 'Isocost' and 'Q₁' are on the wrong curves: the curve drawn as isocost is labeled 'Q₁', and the curve drawn as isoquant is labeled 'Isocost'.",
+   "fix": "Swap the labels back: 'Isocost' goes on the isocost curve and 'Q₁' on the isoquant curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "isocost",
+    "isoquant"
+   ]
+  },
   "keynesian_cross/ae_slope_above_one": {
    "explanation": "AE has slope equal to the MPC, which is between 0 and 1, so AE must be flatter than the 45° line and cross it from above.",
    "fix": "Draw AE with a positive intercept and slope < 1.",
@@ -691,6 +754,15 @@
    "explanation": "None of the curves are labeled, so it is ambiguous which is which.",
    "fix": "Label every curve.",
    "severity": "minor",
+   "highlight_roles": [
+    "45_degree",
+    "aggregate_expenditure"
+   ]
+  },
+  "keynesian_cross/curve_labels_swapped": {
+   "explanation": "The labels '45° line (AE = Y)' and 'AE = C + I + G + NX' are on the wrong curves: the curve drawn as 45 degree is labeled 'AE = C + I + G + NX', and the curve drawn as aggregate expenditure is labeled '45° line (AE = Y)'.",
+   "fix": "Swap the labels back: '45° line (AE = Y)' goes on the 45 degree curve and 'AE = C + I + G + NX' on the aggregate expenditure curve.",
+   "severity": "major",
    "highlight_roles": [
     "45_degree",
     "aggregate_expenditure"
@@ -769,6 +841,15 @@
     "supply_lf"
    ]
   },
+  "loanable_funds/curve_labels_swapped": {
+   "explanation": "The labels 'S_LF' and 'D_LF₁' are on the wrong curves: the curve drawn as supply lf is labeled 'D_LF₁', and the curve drawn as demand lf is labeled 'S_LF'.",
+   "fix": "Swap the labels back: 'S_LF' goes on the supply lf curve and 'D_LF₁' on the demand lf curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand_lf",
+    "supply_lf"
+   ]
+  },
   "lorenz_curve/lorenz_above_equality": {
    "explanation": "A Lorenz curve can never lie above the line of equality: the poorest x% cannot earn more than x% of income.",
    "fix": "Draw the Lorenz curve bowed below the 45° line.",
@@ -806,6 +887,15 @@
    "explanation": "None of the curves are labeled, so it is ambiguous which is which.",
    "fix": "Label every curve.",
    "severity": "minor",
+   "highlight_roles": [
+    "line_of_equality",
+    "lorenz_curve"
+   ]
+  },
+  "lorenz_curve/curve_labels_swapped": {
+   "explanation": "The labels 'Line of equality' and 'Lorenz curve' are on the wrong curves: the curve drawn as line of equality is labeled 'Lorenz curve', and the curve drawn as lorenz curve is labeled 'Line of equality'.",
+   "fix": "Swap the labels back: 'Line of equality' goes on the line of equality curve and 'Lorenz curve' on the lorenz curve curve.",
+   "severity": "major",
    "highlight_roles": [
     "line_of_equality",
     "lorenz_curve"
@@ -852,6 +942,15 @@
     "labor_demand",
     "labor_supply",
     "minimum_wage"
+   ]
+  },
+  "minimum_wage/curve_labels_swapped": {
+   "explanation": "The labels 'D_L = MRP' and 'S_L' are on the wrong curves: the curve drawn as labor demand is labeled 'S_L', and the curve drawn as labor supply is labeled 'D_L = MRP'.",
+   "fix": "Swap the labels back: 'D_L = MRP' goes on the labor demand curve and 'S_L' on the labor supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "labor_demand",
+    "labor_supply"
    ]
   },
   "money_market/ms_upward": {
@@ -902,6 +1001,15 @@
     "money_supply"
    ]
   },
+  "money_market/curve_labels_swapped": {
+   "explanation": "The labels 'MD' and 'MS₁' are on the wrong curves: the curve drawn as money demand is labeled 'MS₁', and the curve drawn as money supply is labeled 'MD'.",
+   "fix": "Swap the labels back: 'MD' goes on the money demand curve and 'MS₁' on the money supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "money_demand",
+    "money_supply"
+   ]
+  },
   "monopolistic_competition_lr/tangent_at_min_atc": {
    "explanation": "A monopolistically competitive firm faces downward-sloping demand, so the tangency must be on the downward-sloping part of ATC, left of the minimum (excess capacity).",
    "fix": "Draw D tangent to ATC to the left of min ATC.",
@@ -946,6 +1054,15 @@
     "demand",
     "marginal_cost",
     "marginal_revenue"
+   ]
+  },
+  "monopolistic_competition_lr/curve_labels_swapped": {
+   "explanation": "The labels 'ATC' and 'MC' are on the wrong curves: the curve drawn as average total cost is labeled 'MC', and the curve drawn as marginal cost is labeled 'ATC'.",
+   "fix": "Swap the labels back: 'ATC' goes on the average total cost curve and 'MC' on the marginal cost curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "average_total_cost",
+    "marginal_cost"
    ]
   },
   "monopoly/price_read_from_mr": {
@@ -1002,6 +1119,15 @@
     "marginal_revenue"
    ]
   },
+  "monopoly/curve_labels_swapped": {
+   "explanation": "The labels 'D = AR' and 'MR' are on the wrong curves: the curve drawn as demand is labeled 'MR', and the curve drawn as marginal revenue is labeled 'D = AR'.",
+   "fix": "Swap the labels back: 'D = AR' goes on the demand curve and 'MR' on the marginal revenue curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
+    "marginal_revenue"
+   ]
+  },
   "monopsony/wage_read_from_mfc": {
    "explanation": "The monopsonist pays the lowest wage workers will accept for Lm, which is on the supply curve, not the MFC = MRP point.",
    "fix": "Drop from the MRP = MFC point down to S and read Wm there.",
@@ -1046,6 +1172,15 @@
     "marginal_factor_cost"
    ]
   },
+  "monopsony/curve_labels_swapped": {
+   "explanation": "The labels 'S = AFC' and 'MFC' are on the wrong curves: the curve drawn as labor supply is labeled 'MFC', and the curve drawn as marginal factor cost is labeled 'S = AFC'.",
+   "fix": "Swap the labels back: 'S = AFC' goes on the labor supply curve and 'MFC' on the marginal factor cost curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "labor_supply",
+    "marginal_factor_cost"
+   ]
+  },
   "negative_externality/social_curve_wrong_side": {
    "explanation": "With a negative externality, social cost exceeds private cost, so MSC must lie above MPC, not below.",
    "fix": "Draw MSC above S = MPC by the external cost per unit.",
@@ -1086,6 +1221,15 @@
     "demand",
     "private_cost",
     "social_cost"
+   ]
+  },
+  "negative_externality/curve_labels_swapped": {
+   "explanation": "The labels 'D = MPB = MSB' and 'S = MPC' are on the wrong curves: the curve drawn as demand is labeled 'S = MPC', and the curve drawn as private cost is labeled 'D = MPB = MSB'.",
+   "fix": "Swap the labels back: 'D = MPB = MSB' goes on the demand curve and 'S = MPC' on the private cost curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
+    "private_cost"
    ]
   },
   "pc_firm_loss/loss_labeled_profit": {
@@ -1134,6 +1278,15 @@
     "marginal_revenue"
    ]
   },
+  "pc_firm_loss/curve_labels_swapped": {
+   "explanation": "The labels 'MC' and 'ATC' are on the wrong curves: the curve drawn as marginal cost is labeled 'ATC', and the curve drawn as average total cost is labeled 'MC'.",
+   "fix": "Swap the labels back: 'MC' goes on the marginal cost curve and 'ATC' on the average total cost curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "average_total_cost",
+    "marginal_cost"
+   ]
+  },
   "pc_firm_profit/output_at_min_atc": {
    "explanation": "Output is set at the minimum of ATC. A profit-maximizing firm produces where MR = MC, which is to the right of min ATC when P is above it.",
    "fix": "Move q* to where P = MC on the rising MC curve.",
@@ -1177,6 +1330,15 @@
     "average_total_cost",
     "marginal_cost",
     "marginal_revenue"
+   ]
+  },
+  "pc_firm_profit/curve_labels_swapped": {
+   "explanation": "The labels 'MC' and 'ATC' are on the wrong curves: the curve drawn as marginal cost is labeled 'ATC', and the curve drawn as average total cost is labeled 'MC'.",
+   "fix": "Swap the labels back: 'MC' goes on the marginal cost curve and 'ATC' on the average total cost curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "average_total_cost",
+    "marginal_cost"
    ]
   },
   "pc_firm_profit/output_where_mc_falling": {
@@ -1224,6 +1386,15 @@
     "marginal_revenue"
    ]
   },
+  "pc_long_run/curve_labels_swapped": {
+   "explanation": "The labels 'MC' and 'ATC' are on the wrong curves: the curve drawn as marginal cost is labeled 'ATC', and the curve drawn as average total cost is labeled 'MC'.",
+   "fix": "Swap the labels back: 'MC' goes on the marginal cost curve and 'ATC' on the average total cost curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "average_total_cost",
+    "marginal_cost"
+   ]
+  },
   "per_unit_subsidy/subsidy_shifts_supply_up": {
    "explanation": "A subsidy lowers producers' effective cost, shifting supply down (right). Shifting it up shows a tax.",
    "fix": "Draw S − subsidy below S; price to buyers falls and quantity rises.",
@@ -1263,6 +1434,15 @@
     "demand",
     "supply",
     "supply_with_subsidy"
+   ]
+  },
+  "per_unit_subsidy/curve_labels_swapped": {
+   "explanation": "The labels 'D' and 'S' are on the wrong curves: the curve drawn as demand is labeled 'S', and the curve drawn as supply is labeled 'D'.",
+   "fix": "Swap the labels back: 'D' goes on the demand curve and 'S' on the supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
+    "supply"
    ]
   },
   "per_unit_tax/tax_shifts_supply_down": {
@@ -1323,6 +1503,15 @@
     "demand",
     "supply",
     "supply_with_tax"
+   ]
+  },
+  "per_unit_tax/curve_labels_swapped": {
+   "explanation": "The labels 'D' and 'S' are on the wrong curves: the curve drawn as demand is labeled 'S', and the curve drawn as supply is labeled 'D'.",
+   "fix": "Swap the labels back: 'D' goes on the demand curve and 'S' on the supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
+    "supply"
    ]
   },
   "perfect_elasticity/perfect_labels_swapped": {
@@ -1400,6 +1589,15 @@
     "srpc"
    ]
   },
+  "phillips_curve/curve_labels_swapped": {
+   "explanation": "The labels 'SRPC' and 'LRPC' are on the wrong curves: the curve drawn as srpc is labeled 'LRPC', and the curve drawn as lrpc is labeled 'SRPC'.",
+   "fix": "Swap the labels back: 'SRPC' goes on the srpc curve and 'LRPC' on the lrpc curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "lrpc",
+    "srpc"
+   ]
+  },
   "positive_externality/social_curve_wrong_side": {
    "explanation": "With a positive externality, social benefit exceeds private benefit, so MSB must lie above MPB.",
    "fix": "Draw MSB above D = MPB.",
@@ -1440,6 +1638,15 @@
     "private_benefit",
     "social_benefit",
     "supply"
+   ]
+  },
+  "positive_externality/curve_labels_swapped": {
+   "explanation": "The labels 'D = MPB' and 'MSB' are on the wrong curves: the curve drawn as private benefit is labeled 'MSB', and the curve drawn as social benefit is labeled 'D = MPB'.",
+   "fix": "Swap the labels back: 'D = MPB' goes on the private benefit curve and 'MSB' on the social benefit curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "private_benefit",
+    "social_benefit"
    ]
   },
   "ppf/ppf_bowed_in": {
@@ -1557,6 +1764,15 @@
     "supply"
    ]
   },
+  "price_ceiling/curve_labels_swapped": {
+   "explanation": "The labels 'D' and 'S' are on the wrong curves: the curve drawn as demand is labeled 'S', and the curve drawn as supply is labeled 'D'.",
+   "fix": "Swap the labels back: 'D' goes on the demand curve and 'S' on the supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
+    "supply"
+   ]
+  },
   "price_floor/floor_below_equilibrium": {
    "explanation": "The floor is below the equilibrium price, so it is non-binding: the market still clears at P*, with no surplus.",
    "fix": "A binding floor must be drawn above P*; otherwise remove the gap label.",
@@ -1606,6 +1822,15 @@
    "highlight_roles": [
     "demand",
     "price_control",
+    "supply"
+   ]
+  },
+  "price_floor/curve_labels_swapped": {
+   "explanation": "The labels 'D' and 'S' are on the wrong curves: the curve drawn as demand is labeled 'S', and the curve drawn as supply is labeled 'D'.",
+   "fix": "Swap the labels back: 'D' goes on the demand curve and 'S' on the supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
     "supply"
    ]
   },
@@ -1798,6 +2023,15 @@
     "supply"
    ]
   },
+  "supply_shift/curve_labels_swapped": {
+   "explanation": "The labels 'D' and 'S₁' are on the wrong curves: the curve drawn as demand is labeled 'S₁', and the curve drawn as supply is labeled 'D'.",
+   "fix": "Swap the labels back: 'D' goes on the demand curve and 'S₁' on the supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
+    "supply"
+   ]
+  },
   "supply_shock/sras_shift_wrong_direction": {
    "explanation": "'Oil prices spike' raises costs of production, so SRAS should shift left.",
    "fix": "Draw SRAS₂ to the left.",
@@ -1834,6 +2068,15 @@
    "explanation": "None of the curves are labeled, so it is ambiguous which is which.",
    "fix": "Label every curve.",
    "severity": "minor",
+   "highlight_roles": [
+    "aggregate_demand",
+    "sras"
+   ]
+  },
+  "supply_shock/curve_labels_swapped": {
+   "explanation": "The labels 'AD' and 'SRAS₁' are on the wrong curves: the curve drawn as aggregate demand is labeled 'SRAS₁', and the curve drawn as sras is labeled 'AD'.",
+   "fix": "Swap the labels back: 'AD' goes on the aggregate demand curve and 'SRAS₁' on the sras curve.",
+   "severity": "major",
    "highlight_roles": [
     "aggregate_demand",
     "sras"
@@ -1888,11 +2131,20 @@
     "supply",
     "world_price"
    ]
+  },
+  "tariff/curve_labels_swapped": {
+   "explanation": "The labels 'D' and 'S (domestic)' are on the wrong curves: the curve drawn as demand is labeled 'S (domestic)', and the curve drawn as supply is labeled 'D'.",
+   "fix": "Swap the labels back: 'D' goes on the demand curve and 'S (domestic)' on the supply curve.",
+   "severity": "major",
+   "highlight_roles": [
+    "demand",
+    "supply"
+   ]
   }
  },
  "input": [
-  320,
-  240
+  448,
+  336
  ],
  "stride": 16
 }

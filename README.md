@@ -4,7 +4,7 @@ Micro and macro economics graphs labeled correct or incorrect, with explanations
 
 - **Import into a product:** [`export/INTEGRATION.md`](export/INTEGRATION.md). Data is in `export/records.jsonl.gz` (schema `export/schema.json`); images are release assets.
 - **Dataset details:** [`dataset/README.md`](dataset/README.md), taxonomy in [`dataset/TAXONOMY.md`](dataset/TAXONOMY.md).
-- **Generate synthetic data:** `python3 generate.py --per 40 --out dataset/synthetic --jobs 8`
+- **Generate synthetic data:** `python3 generate.py --per 100 --out dataset/synthetic --jobs 8`
 - **Train the baseline (CPU):** `python3 train/data.py && python3 train/train.py --epochs 15`
 - **Whiteboard viewer:** `python3 -m http.server`, then open `/viewer/index.html`
 - **Rebuild the export:** `python3 export.py`
@@ -14,7 +14,7 @@ Micro and macro economics graphs labeled correct or incorrect, with explanations
 One-time setup (needs internet once):
 ```bash
 python3 -m venv .venv && .venv/bin/pip install torch torchvision pillow numpy
-# download model.pt from the data-v1 release into train/
+# download model.pt from the data-v2 release into train/
 ```
 Then, fully offline:
 ```bash
@@ -37,37 +37,62 @@ Treat the checker's own `why`/`fix` lines as authoritative and Bonsai's text as 
 
 ## How accurate is it?
 
-Baseline model: `train/model.pt` (ResNet-18, CPU-trained, about 46 MB, in the `data-v1` release). It was trained for 5 epochs on synthetic graphs, then fine-tuned for 4 epochs with 1,012 hand-reviewed real diagrams added. All numbers below are on held-out data the model never trained on.
+Current model (v2): `train/model.pt` (ResNet-18, CPU-trained, about 46 MB, in the `data-v2` release). Input is 448x336, up from 320x240 in v1, so small labels are readable. It was initialized from v1 and trained for 5 more epochs on 18,274 synthetic graphs (v1 had 7,002), plus 1,012 hand-reviewed real diagrams. The new graphs include a new mistake type: two curves carry each other's labels, across 29 graph types. All numbers below are on held-out data neither model trained on. Both models were scored on the same graphs with `train/compare.py`.
 
-**Synthetic held-out set** (873 graphs: 206 correct, 667 wrong)
+**Synthetic held-out set** (2,555 graphs: 580 correct, 1,975 wrong)
 
-| Task | Accuracy |
-|---|---|
-| Graph type (41 types) | 99.0% |
-| Right vs wrong | 88.2% (correct graphs passed: 90.8%, wrong graphs caught: 87.4%) |
-| Which mistake it is (on wrong graphs) | 94.5% |
-| Points at the wrong part of the graph (heatmap peak on the faulty element) | 89.4% |
+| Task | v1 | v2 |
+|---|---|---|
+| Graph type (41 types) | 98.3% | 99.5% |
+| Right vs wrong | 84.3% | 92.6% |
+| Correct graphs passed | 88.5% | 97.4% |
+| Wrong graphs caught | 83.1% | 91.2% |
+| Which mistake it is (on wrong graphs) | 86.9% | 97.1% |
+| Points at the wrong part of the graph (heatmap peak on the faulty element) | 88.0% | 92.7% |
+| Label mistakes caught (959 swapped or wrong labels) | 73.7% | 89.8% |
 
-**By drawing style** (same held-out set)
+**By drawing style** (right vs wrong, v1 -> v2)
 
-| Style | n | Graph type | Right vs wrong | Which mistake |
+| Style | n | Right vs wrong | Wrong caught | Which mistake |
 |---|---|---|---|---|
-| Clean / textbook | 196 | 100% | 90.8% | 98.7% |
-| Hand-drawn (marker, pencil, handwriting) | 342 | 98.5% | 88.6% | 96.2% |
-| Photo of a hand-drawn graph (tilt, glare, blur) | 335 | 98.8% | 86.3% | 90.2% |
+| Clean / textbook | 602 | 84.7% -> 93.5% | 82.3% -> 91.8% | 89.6% -> 97.8% |
+| Hand-drawn (marker, pencil, handwriting) | 1,016 | 85.5% -> 92.8% | 84.7% -> 91.1% | 88.0% -> 97.2% |
+| Photo of a hand-drawn graph (tilt, glare, blur) | 937 | 82.8% -> 91.9% | 82.0% -> 91.0% | 84.1% -> 96.4% |
+
+**Mistakes v2 still misses** (wrong graphs caught on the held-out set; small samples)
+
+| Mistake | n | v1 | v2 |
+|---|---|---|---|
+| `curve_labels_swapped` (new) | 143 | 17% | 96% |
+| `point_labels_wrong` (PPF) | 14 | 29% | 100% |
+| `atc_avc_labels_swapped` | 15 | 13% | 87% |
+| `qs_qd_swapped` | 34 | 15% | 3% |
+| `q_labels_swapped` | 29 | 0% | 3% |
+| `loss_labeled_profit` | 15 | 7% | 7% |
+| `ms_shift_wrong_direction` | 13 | 0% | 0% |
+| `comparative_advantage_reversed` | 13 | 23% | 0% |
+| `fx_label_wrong` | 12 | 67% | 0% |
+| `shift_wrong_direction` | 36 | 56% | 31% |
+
+For most of these, the model often names the right mistake when asked, but still says "correct". These are small swaps of one label or direction on an otherwise normal-looking graph. Full per-mistake numbers: `train/compare_v1.json`, `train/compare_v2.json`.
+
+**User drawings and hand-made tests** (`user_tests/`)
+
+- 2 correct hand drawings (supply/demand, monopoly): both models say correct.
+- 6 generated wrong graphs: v1 caught 5 and missed the wrong PPF point labels; v2 caught all 6 and named each mistake.
+- A mirrored copy of the supply/demand drawing, where D slopes up: **both models still call it correct**. v2 thinks it is a monopsony graph.
 
 **Real diagrams from Wikimedia Commons** (222 held out, hand-reviewed)
 
-- Right vs wrong: 99.1%. Correct diagrams passed: 99.5%. Wrong diagrams caught: 1 of 2.
-- Caution: 220 of these 222 are correct, so a model that always answers "correct" would also score 99.1%. This mainly shows the model no longer rejects real correct diagrams. It says almost nothing about catching real mistakes.
+- Right vs wrong: v1 99.1%, v2 99.5%. Correct diagrams passed: v1 219 of 220, v2 220 of 220. Wrong diagrams caught: 1 of 2, for both models.
+- Caution: 220 of these 222 are correct, so a model that always answers "correct" would score 99.1%. This mainly shows the model does not reject real correct diagrams. It says almost nothing about catching real mistakes.
 - Before real images were added, the synthetic-only model flagged about 90% of correct real diagrams as wrong. Fine-tuning fixed that.
 
 **Limits, read before relying on it**
 
 - The synthetic test graphs come from the same generator as the training graphs: same mistake types, same drawing styles. High synthetic scores mean the model is good at the generator's mistakes, not at every mistake a person can make.
-
-- Genuinely wrong diagrams are rare online: only 18 among the 1,862 reviewed. So wrong-graph detection on real diagrams is essentially unmeasured. The 87–91% "caught" rates come from synthetic mistakes.
+- Genuinely wrong diagrams are rare online: only 18 among the 1,862 reviewed. So wrong-graph detection on real diagrams is essentially unmeasured.
 - Mistake type, location, and fix steps are scored only on synthetic graphs. Real diagrams have a right/wrong label but no per-element annotations.
 - Hand-drawn results come from synthetic hand-drawn renders, not real photos of people's drawings. Test it on your own photos with `python3 train/predict.py photo.jpg`.
-- Metrics files: `train/metrics_synth_only.json`, `train/metrics_finetune.json`, `train/metrics_by_style.json`, and `train/metrics_real.json`. The last one covers all reviewed real images, including training ones, so it overstates accuracy.
+- Metrics files: `train/compare_v1.json` and `train/compare_v2.json` (the tables above), and `train/metrics.json` (v2 training log). The v1 files are `train/metrics_synth_only.json`, `train/metrics_finetune.json`, `train/metrics_by_style.json`, and `train/metrics_real.json`; the last covers all reviewed real images, including training ones, so it overstates accuracy. The v1 model is still in the `data-v1` release.
 

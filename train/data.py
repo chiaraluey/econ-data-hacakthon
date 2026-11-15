@@ -5,7 +5,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SYN = os.path.join(ROOT, "dataset/synthetic")
-W, H, S = 320, 240, 16          # input size and heatmap stride -> 20x15 grid
+W, H, S = 448, 336, 16          # input size and heatmap stride -> 28x21 grid (v1 model used 320x240)
 
 
 def split_of(rid):
