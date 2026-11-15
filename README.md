@@ -35,6 +35,26 @@ The vision model above decides right/wrong; Bonsai only rewrites the result as t
 
 Treat the checker's own `why`/`fix` lines as authoritative and Bonsai's text as a draft. `LMSTUDIO_MODEL` selects a larger local model.
 
+## LM Studio labeling round (v3, not the default model)
+
+A fine-tuning round where Bonsai-2 4B, served locally by LM Studio, checked the training labels:
+
+1. `gen_lms_batch.py` generated 1,520 new graphs (fresh seeds, 13 graph types used by the whiteboard lessons, every mistake type).
+2. `lmstudio/lmstudio_label.py` asked Bonsai-2 4B in LM Studio to read the curve labels on each image. The 1,262 images where Bonsai read at least half of the true curve labels were kept (`lmstudio/lmstudio_labels.jsonl`).
+3. `lmstudio/finetune_mac.py` fine-tuned v2 on those 1,262 images plus 2,500 replayed training images, on an Apple-silicon GPU (MPS, 3 epochs, about 4 minutes). Output: `model_v3.pt` in the data-v2 release.
+
+Same held-out tests as above (`train/compare_v3.json`):
+
+| | v2 | v3 |
+|---|---|---|
+| Right vs wrong | 92.6% | 92.8% |
+| Wrong graphs caught | 91.2% | 91.8% |
+| Correct graphs passed | 97.4% | 96.2% |
+| Label mistakes caught | 89.8% | 91.0% |
+| Real diagrams: correct ones flagged wrong | 0 of 220 | 1 of 220 |
+
+v3 is a wash overall: it catches slightly more mistakes but flags more correct graphs as wrong, so v2 stays the default. The images Bonsai read correctly are biased towards the easier ones, so this round is a labeling check, not an accuracy gain.
+
 ## How accurate is it?
 
 Current model (v2): `train/model.pt` (ResNet-18, CPU-trained, about 46 MB, in the `data-v2` release). Input is 448x336, up from 320x240 in v1, so small labels are readable. It was initialized from v1 and trained for 5 more epochs on 18,274 synthetic graphs (v1 had 7,002), plus 1,012 hand-reviewed real diagrams. The new graphs include a new mistake type: two curves carry each other's labels, across 29 graph types. All numbers below are on held-out data neither model trained on. Both models were scored on the same graphs with `train/compare.py`.
